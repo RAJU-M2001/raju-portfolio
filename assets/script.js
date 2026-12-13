@@ -155,6 +155,57 @@ sections.forEach(section => {
 
 
 /* =================================
+   CONTACT EMAIL ACTIONS
+================================= */
+
+const emailButton = document.querySelector(".email-button");
+const copyEmailBtn = document.querySelector(".copy-email-btn");
+const contactStatus = document.getElementById("contact-status");
+
+emailButton?.addEventListener("click", () => {
+
+    let leftWindow = false;
+    const onBlur = () => {
+        leftWindow = true;
+    };
+
+    window.addEventListener("blur", onBlur, { once: true });
+
+    window.setTimeout(() => {
+        window.removeEventListener("blur", onBlur);
+
+        if (!leftWindow && contactStatus) {
+            contactStatus.textContent =
+                "No default mail app opened? Use 'Open in Gmail ↗' or 'Copy email' above.";
+        }
+    }, 600);
+
+});
+
+copyEmailBtn?.addEventListener("click", async () => {
+
+    const email = copyEmailBtn.dataset.email || "rajutamilarasan1@gmail.com";
+
+    try {
+        await navigator.clipboard.writeText(email);
+        copyEmailBtn.textContent = "Copied ✓";
+        copyEmailBtn.classList.add("copied");
+        if (contactStatus) {
+            contactStatus.textContent = `Copied ${email} to clipboard.`;
+        }
+
+        window.setTimeout(() => {
+            copyEmailBtn.textContent = "Copy email";
+            copyEmailBtn.classList.remove("copied");
+        }, 2200);
+    } catch {
+        window.location.href = `mailto:${email}`;
+    }
+
+});
+
+
+/* =================================
    FOOTER YEAR
 ================================= */
 

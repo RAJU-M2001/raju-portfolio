@@ -38,9 +38,15 @@
 
     <header class="site-header">
 
-        <a href="#home" class="brand">
-            <span class="brand-mark">R<span>.</span></span>
-            <span>RAJU<span class="brand-muted">M</span></span>
+        <a href="#home" class="brand" aria-label="Raju M - Home">
+            <span class="brand-orb" aria-hidden="true">
+                <span class="brand-ring"></span>
+                <span class="brand-initials">RM</span>
+            </span>
+            <span class="brand-copy">
+                <span class="brand-name">Raju<span class="brand-accent">.</span>M</span>
+                <span class="brand-role">QA ENGINEER</span>
+            </span>
         </a>
 
         <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -54,6 +60,9 @@
             <a href="#skills">Skills</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
+            <a href="assets/Raju_M_Resume.pdf" download="Raju_M_Resume.pdf" class="nav-resume">
+                Resume <span>↓</span>
+            </a>
             <a href="#contact" class="nav-contact">
                 Let's connect <span>↗</span>
             </a>
@@ -83,8 +92,9 @@
 
                 <h2>
                     Software Quality
-                    <span class="typed" id="typed-text">Analyst</span>
-                    <span class="typing-caret">|</span>
+                    <span class="typed-line">
+                        <span class="typed" id="typed-text">Analyst</span><span class="typing-caret">|</span>
+                    </span>
                 </h2>
 
                 <p class="hero-description">
@@ -99,6 +109,11 @@
                         Explore my work <span>↗</span>
                     </a>
 
+                    <a href="assets/Raju_Muthukumar_Resume.pdf" download="Raju_Muthukumar_Resume.pdf"
+                        class="button button-ghost resume-button">
+                        Download Resume <span>↓</span>
+                    </a>
+
                     <a href="#contact" class="button button-ghost">
                         Get in touch
                     </a>
@@ -108,11 +123,11 @@
                 <div class="hero-meta">
                     <span>
                         <i class="meta-line"></i>
-                        Manual & Automation Testing
+                        Manual, Automation, API & Payment QA
                     </span>
 
                     <span>
-                        Based in India · Open to global opportunities
+                        Coimbatore, India · Open to global opportunities
                     </span>
                 </div>
 
@@ -123,8 +138,13 @@
             <div class="hero-visual">
 
                 <div class="visual-label">
-                    <span>QUALITY</span>
-                    <b>01 / 04</b>
+                    <div class="visual-label-top">
+                        <span>QA STACK · WOYAGE AI INC</span>
+                        <b>WEB · ANDROID · iOS</b>
+                    </div>
+                    <p class="visual-label-sub">
+                        Manual &amp; E2E · Playwright Python · REST API · Stripe &amp; IAP · MongoDB · CI/CD
+                    </p>
                 </div>
 
                 <div class="planet planet-main"></div>
@@ -135,24 +155,46 @@
 
                 <div class="floating-tag tag-automation">
                     <span class="tag-icon">⌘</span>
-
                     <span>
-                        <b>Automation</b>
-                        <small>Playwright · Python</small>
+                        <b>Automation &amp; Code</b>
+                        <small>Playwright · Pytest · POM · Python</small>
                     </span>
                 </div>
 
-                <div class="floating-tag tag-quality">
+                <div class="floating-tag tag-testing">
                     <span class="tag-icon">✓</span>
-
                     <span>
-                        <b>Quality first</b>
-                        <small>Reliable releases</small>
+                        <b>Manual &amp; E2E QA</b>
+                        <small>Functional · Regression · UAT</small>
+                    </span>
+                </div>
+
+                <div class="floating-tag tag-api">
+                    <span class="tag-icon">⚡</span>
+                    <span>
+                        <b>API &amp; Database</b>
+                        <small>Postman · Fiddler · MongoDB · MySQL</small>
+                    </span>
+                </div>
+
+                <div class="floating-tag tag-mobile">
+                    <span class="tag-icon">▣</span>
+                    <span>
+                        <b>Mobile &amp; Payments</b>
+                        <small>Android · iOS · Stripe · IAP</small>
+                    </span>
+                </div>
+
+                <div class="floating-tag tag-tools">
+                    <span class="tag-icon">▤</span>
+                    <span>
+                        <b>QA Tools &amp; CI/CD</b>
+                        <small>Jira · TestRail · GitHub Actions</small>
                     </span>
                 </div>
 
                 <div class="visual-coordinate">
-                    13° QA / 2026
+                    13° QA / 2026 · AGILE SCRUM
                 </div>
 
             </div>
@@ -180,44 +222,79 @@
                     </span>
                 </h2>
 
+                <div class="about-highlights">
+                    <div class="about-highlight-item">
+                        <span class="tag-icon">◈</span>
+                        <div>
+                            <b>Current Role</b>
+                            <small>Software Quality Analyst · Woyage AI Inc, Coimbatore</small>
+                        </div>
+                    </div>
+                    <div class="about-highlight-item">
+                        <span class="tag-icon">▣</span>
+                        <div>
+                            <b>Cross-Platform &amp; Payments</b>
+                            <small>Web, Android &amp; iOS · Stripe &amp; IAP Sandbox</small>
+                        </div>
+                    </div>
+                    <div class="about-highlight-item">
+                        <span class="tag-icon">⌘</span>
+                        <div>
+                            <b>Automation &amp; Delivery</b>
+                            <small>Playwright · Pytest · POM · CI/CD · Agile Scrum</small>
+                        </div>
+                    </div>
+                </div>
+
             </div>
 
             <div class="about-content">
 
                 <p class="about-lead">
-                    I'm a QA professional focused on building confidence
-                    in every release.
+                    I'm a Software Quality Analyst focused on turning complex
+                    workflows into reliable, production-ready releases.
                 </p>
 
                 <p>
-                    My work spans manual testing, UI automation,
-                    API validation, and defect investigation.
-                    I enjoy understanding how products behave,
-                    finding edge cases, and helping teams ship
-                    dependable software.
+                    At Woyage AI Inc, I own end-to-end manual and automated QA
+                    across web, Android, and iOS applications—designing
+                    requirement-driven test cases, building scalable Playwright
+                    (Python, Pytest, POM) automation suites, and conducting
+                    functional, regression, smoke, sanity, black-box, white-box,
+                    and cross-browser testing.
                 </p>
 
                 <p>
-                    Currently working with Woyage.ai, while continuously
-                    improving my automation engineering skills
-                    and building practical projects.
+                    Beyond UI validation, I verify REST APIs with Postman and
+                    Fiddler Classic, validate persisted records using MongoDB
+                    and MySQL queries, and test Stripe web payments plus
+                    Android and iOS In-App Purchases (IAP) in sandbox
+                    environments.
+                </p>
+
+                <p>
+                    Building on my earlier Quality Control role in RTA portfolio
+                    operations at CAMS (Chennai) and my MCA &amp; BCA degrees
+                    from VELS University, I collaborate closely with developers,
+                    product managers, and designers across Agile Scrum sprints
+                    using Jira, TestRail, Loom, and GitHub Actions CI/CD.
                 </p>
 
                 <div class="stat-row">
 
                     <div>
-                        <strong>4+</strong>
-                        <span>Testing disciplines</span>
+                        <strong>9</strong>
+                        <span>Core QA &amp; tech domains</span>
                     </div>
 
                     <div>
                         <strong>3</strong>
-                        <span>Featured projects</span>
+                        <span>Platforms: Web · Android · iOS</span>
                     </div>
 
                     <div>
-                        <strong>∞</strong>
-                        <span>Curiosity to learn</span>
+                        <strong>2</strong>
+                        <span>Industry roles (Woyage AI &amp; CAMS)</span>
                     </div>
 
                 </div>
@@ -250,85 +327,157 @@
             <div class="skill-grid">
 
                 <article class="skill-card">
-
-                    <div class="card-symbol">◈</div>
-
-                    <h3>Automation Testing</h3>
-
-                    <p>
-                        Building maintainable browser automation
-                        and validating critical user journeys.
-                    </p>
-
-                    <div class="chip-list">
-                        <span>Playwright</span>
-                        <span>Python</span>
-                        <span>Selenium</span>
-                        <span>Cypress</span>
+                    <div class="skill-card-head">
+                        <span class="tag-icon">✓</span>
+                        <h3>Testing</h3>
                     </div>
-
-                </article>
-
-
-                <article class="skill-card">
-
-                    <div class="card-symbol">⌁</div>
-
-                    <h3>Manual Testing</h3>
-
                     <p>
-                        Structured test execution to uncover
-                        functional, usability, and regression issues.
+                        Comprehensive manual and functional validation across
+                        user journeys and release cycles.
                     </p>
-
                     <div class="chip-list">
+                        <span>Manual</span>
                         <span>Functional</span>
+                        <span>UI</span>
                         <span>Regression</span>
+                        <span>Smoke</span>
+                        <span>Sanity</span>
                         <span>Exploratory</span>
-                        <span>UI Testing</span>
+                        <span>Black-Box</span>
+                        <span>White-Box</span>
+                        <span>UAT</span>
+                        <span>Integration</span>
+                        <span>End-to-End</span>
                     </div>
-
                 </article>
 
+                <article class="skill-card">
+                    <div class="skill-card-head">
+                        <span class="tag-icon">⌘</span>
+                        <h3>Automation</h3>
+                    </div>
+                    <p>
+                        Scalable browser automation frameworks built for
+                        maintainability and fast feedback.
+                    </p>
+                    <div class="chip-list">
+                        <span>Playwright (Python)</span>
+                        <span>Pytest</span>
+                        <span>Page Object Model (POM)</span>
+                        <span>Selenium WebDriver (Java – training)</span>
+                    </div>
+                </article>
 
                 <article class="skill-card">
-
-                    <div class="card-symbol">⌘</div>
-
-                    <h3>API & Debugging</h3>
-
+                    <div class="skill-card-head">
+                        <span class="tag-icon">&lt;/&gt;</span>
+                        <h3>Programming</h3>
+                    </div>
                     <p>
-                        Inspecting requests, responses,
-                        integrations, and application behaviour.
+                        Clean scripting and object-oriented foundations for
+                        test automation and tooling.
                     </p>
+                    <div class="chip-list">
+                        <span>Python</span>
+                        <span>Core Java (training project)</span>
+                    </div>
+                </article>
 
+                <article class="skill-card">
+                    <div class="skill-card-head">
+                        <span class="tag-icon">▣</span>
+                        <h3>Mobile &amp; Payments</h3>
+                    </div>
+                    <p>
+                        Cross-platform testing and end-to-end payment
+                        verification across web and mobile stores.
+                    </p>
+                    <div class="chip-list">
+                        <span>Android</span>
+                        <span>iOS</span>
+                        <span>Stripe</span>
+                        <span>In-App Purchases (IAP)</span>
+                        <span>Sandbox Validation</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-card-head">
+                        <span class="tag-icon">⇄</span>
+                        <h3>API &amp; Network</h3>
+                    </div>
+                    <p>
+                        Validating backend endpoints, payloads, status codes,
+                        and live network traffic.
+                    </p>
                     <div class="chip-list">
                         <span>Postman</span>
+                        <span>REST API</span>
                         <span>Fiddler Classic</span>
-                        <span>API Testing</span>
                     </div>
-
                 </article>
 
+                <article class="skill-card">
+                    <div class="skill-card-head">
+                        <span class="tag-icon">⛁</span>
+                        <h3>Database</h3>
+                    </div>
+                    <p>
+                        Querying and verifying persisted records to ensure
+                        backend data integrity.
+                    </p>
+                    <div class="chip-list">
+                        <span>MongoDB</span>
+                        <span>MySQL</span>
+                    </div>
+                </article>
 
                 <article class="skill-card">
-
-                    <div class="card-symbol">▤</div>
-
-                    <h3>QA Workflow</h3>
-
+                    <div class="skill-card-head">
+                        <span class="tag-icon">▤</span>
+                        <h3>Test &amp; Defect Tools</h3>
+                    </div>
                     <p>
-                        Organising test coverage, documenting defects,
-                        and collaborating with teams.
+                        Managing test plans, execution runs, defect lifecycles,
+                        and visual bug reproduction.
                     </p>
-
                     <div class="chip-list">
                         <span>Jira</span>
                         <span>TestRail</span>
-                        <span>Test Cases</span>
-                        <span>Bug Reporting</span>
+                        <span>Loom</span>
                     </div>
+                </article>
 
+                <article class="skill-card">
+                    <div class="skill-card-head">
+                        <span class="tag-icon">⎇</span>
+                        <h3>CI/CD &amp; Version Control</h3>
+                    </div>
+                    <p>
+                        Source control workflows and automated CI pipelines
+                        for continuous quality checks.
+                    </p>
+                    <div class="chip-list">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>GitHub Actions</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-card-head">
+                        <span class="tag-icon">◈</span>
+                        <h3>Methodologies</h3>
+                    </div>
+                    <p>
+                        Structured sprint collaboration across the full
+                        software and testing lifecycles.
+                    </p>
+                    <div class="chip-list">
+                        <span>Agile Scrum</span>
+                        <span>SDLC</span>
+                        <span>STLC</span>
+                    </div>
                 </article>
 
             </div>
@@ -353,64 +502,136 @@
 
             <div class="timeline">
 
-                <div class="timeline-marker"></div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
 
-                <article class="timeline-card">
+                    <article class="timeline-card">
 
-                    <div class="timeline-top">
+                        <div class="timeline-top">
 
-                        <div>
+                            <div>
 
-                            <span class="timeline-type">
-                                PROFESSIONAL EXPERIENCE
+                                <span class="timeline-type">
+                                    PROFESSIONAL EXPERIENCE
+                                </span>
+
+                                <h3>Software Quality Analyst</h3>
+
+                                <h4>Woyage AI Inc, Coimbatore</h4>
+
+                            </div>
+
+                            <span class="timeline-date">
+                                February 2025 – Present
                             </span>
-
-                            <h3>Software Quality Analyst</h3>
-
-                            <h4>Woyage.ai</h4>
 
                         </div>
 
-                        <span class="timeline-date">
-                            Feb 2025 — Present
-                        </span>
+                        <ul>
 
-                    </div>
+                            <li>
+                                Perform end-to-end manual testing of web and mobile applications to validate
+                                functionality, usability, and application quality.
+                            </li>
 
-                    <ul>
+                            <li>
+                                Design, review, and execute test cases based on functional requirements and
+                                business workflows.
+                            </li>
 
-                        <li>
-                            Perform manual and automation testing
-                            to validate application functionality
-                            and user workflows.
-                        </li>
+                            <li>
+                                Develop and maintain web automation scripts using Playwright with Python and the
+                                Page Object Model (POM) design pattern.
+                            </li>
 
-                        <li>
-                            Develop and maintain browser automation
-                            using Playwright with Python.
-                        </li>
+                            <li>
+                                Conduct functional, regression, smoke, sanity, and exploratory testing, including
+                                cross-browser validation.
+                            </li>
 
-                        <li>
-                            Validate APIs and investigate application
-                            behaviour using Postman and Fiddler Classic.
-                        </li>
+                            <li>
+                                Perform REST API testing using Postman and validate backend data using MongoDB queries.
+                            </li>
 
-                        <li>
-                            Document test cases, report defects in Jira,
-                            and support quality-focused release activities.
-                        </li>
+                            <li>
+                                Identify, document, track, and verify defects using Jira; maintain test cases and
+                                execution records in TestRail.
+                            </li>
 
-                    </ul>
+                            <li>
+                                Coordinate QA activities and sprint deliverables while collaborating with developers,
+                                product managers, designers, and other stakeholders.
+                            </li>
 
-                    <div class="chip-list">
-                        <span>Playwright</span>
-                        <span>Python</span>
-                        <span>Jira</span>
-                        <span>TestRail</span>
-                        <span>Postman</span>
-                    </div>
+                            <li>
+                                Participate in Sprint Planning, Backlog Refinement, Daily Stand-ups, Sprint Reviews, and
+                                Retrospectives; support QA knowledge sharing and test case reviews.
+                            </li>
 
-                </article>
+                        </ul>
+
+                        <div class="chip-list">
+                            <span>Playwright</span>
+                            <span>Python</span>
+                            <span>POM</span>
+                            <span>Postman</span>
+                            <span>MongoDB</span>
+                            <span>Jira</span>
+                            <span>TestRail</span>
+                            <span>Agile Scrum</span>
+                        </div>
+
+                    </article>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+
+                    <article class="timeline-card">
+
+                        <div class="timeline-top">
+
+                            <div>
+
+                                <span class="timeline-type">
+                                    OPERATIONS &amp; QUALITY CONTROL
+                                </span>
+
+                                <h3>Executive Operator – QC</h3>
+
+                                <h4>Computer Age Management Services (CAMS), Chennai</h4>
+
+                            </div>
+
+                            <span class="timeline-date">
+                                February 2024 – October 2024
+                            </span>
+
+                        </div>
+
+                        <ul>
+
+                            <li>
+                                Worked in the RTA (Registrar and Transfer Agent) Portfolio Processing team, supporting
+                                day-to-day investor and portfolio-related operations.
+                            </li>
+
+                            <li>
+                                Supported QC and processing activities across registration, NPO, UBO, and FATCH
+                                processes.
+                            </li>
+
+                        </ul>
+
+                        <div class="chip-list">
+                            <span>RTA Operations</span>
+                            <span>Quality Control</span>
+                            <span>Portfolio Processing</span>
+                            <span>NPO / UBO / FATCH</span>
+                        </div>
+
+                    </article>
+                </div>
 
             </div>
 
@@ -441,13 +662,12 @@
 
                 <article class="project-card">
 
-                    <div class="project-art art-woyage">
+                    <div class="project-art art-vibelyn">
 
-                        <span class="art-orbit"></span>
-                        <span class="art-core">W</span>
+                        <span class="vibe-circle">V</span>
 
                         <span class="art-caption">
-                            WEB PLATFORM / QA
+                            WEB · ANDROID · IOS / QA &amp; PAYMENTS
                         </span>
 
                     </div>
@@ -455,21 +675,81 @@
                     <div class="project-info">
 
                         <div class="project-category">
-                            PROFESSIONAL PROJECT
+                            WOYAGE AI · SOFTWARE QUALITY ANALYST
                         </div>
 
-                        <h3>Woyage.ai</h3>
+                        <h3>Vibelyn.ai</h3>
 
-                        <p>
-                            Quality assurance for a web platform,
-                            covering user workflows, functional
-                            behaviour, and browser automation.
+                        <p class="project-subtitle">
+                            End-to-End Manual &amp; Web Automation Testing
                         </p>
+
+                        <ul class="project-points">
+                            <li>End-to-end UI &amp; functional testing across Web, Android, and iOS using manual and
+                                Playwright automation.</li>
+                            <li>Black-box, white-box, and regression testing to validate release quality.</li>
+                            <li>REST API validation with Postman and backend user data verification in MongoDB.</li>
+                            <li>Verified Stripe web payments and Android/iOS In-App Purchases (IAP) in sandbox
+                                environments.</li>
+                        </ul>
 
                         <div class="chip-list">
                             <span>Playwright</span>
-                            <span>Python</span>
-                            <span>Manual QA</span>
+                            <span>Web / Android / iOS</span>
+                            <span>Postman</span>
+                            <span>MongoDB</span>
+                            <span>Stripe &amp; IAP</span>
+                        </div>
+
+                        <a href="https://vibelyn.ai/" target="_blank" rel="noreferrer" class="text-link">
+                            Visit website ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-art art-woyage">
+
+                        <span class="art-orbit"></span>
+                        <span class="art-core">T</span>
+
+                        <span class="art-caption">
+                            WEB PLATFORM / AUTOMATION &amp; QA
+                        </span>
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            WOYAGE AI · SOFTWARE QUALITY ANALYST
+                        </div>
+
+                        <h3>Talent.Woyage.ai</h3>
+
+                        <p class="project-subtitle">
+                            End-to-End Manual &amp; Web Automation Testing
+                        </p>
+
+                        <ul class="project-points">
+                            <li>Web automation built with Playwright, Python, Pytest, and Page Object Model (POM).</li>
+                            <li>Automated key workflows: authentication, dashboard, resume builder, and mock interview
+                                modules.</li>
+                            <li>Executed manual, functional, regression, and REST API testing across core flows.</li>
+                            <li>Managed test cases, defect tracking, and execution reporting with TestRail and Jira.
+                            </li>
+                        </ul>
+
+                        <div class="chip-list">
+                            <span>Playwright</span>
+                            <span>Pytest &amp; POM</span>
+                            <span>API Testing</span>
+                            <span>TestRail</span>
+                            <span>Jira</span>
                         </div>
 
                         <a href="https://woyage.ai/" target="_blank" rel="noreferrer" class="text-link">
@@ -483,52 +763,12 @@
 
                 <article class="project-card">
 
-                    <div class="project-art art-vibelyn">
-
-                        <span class="vibe-circle">V</span>
-
-                        <span class="art-caption">
-                            PRODUCT / TESTING
-                        </span>
-
-                    </div>
-
-                    <div class="project-info">
-
-                        <div class="project-category">
-                            PROJECT EXPERIENCE
-                        </div>
-
-                        <h3>Vibelyn.ai</h3>
-
-                        <p>
-                            Project experience involving product quality,
-                            application workflows, and testing practice.
-                        </p>
-
-                        <div class="chip-list">
-                            <span>QA Testing</span>
-                            <span>Web</span>
-                            <span>Validation</span>
-                        </div>
-
-                        <span class="text-link">
-                            Project details available on request
-                        </span>
-
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
                     <div class="project-art art-bikez">
 
                         <span class="bike-symbol">⌁</span>
 
                         <span class="art-caption">
-                            PERSONAL PROJECT / AUTOMATION
+                            FULL-STACK · QA · DEVOPS · CI/CD
                         </span>
 
                     </div>
@@ -536,21 +776,28 @@
                     <div class="project-info">
 
                         <div class="project-category">
-                            PERSONAL PROJECT
+                            PERSONAL PROJECT · END-TO-END OWNERSHIP
                         </div>
 
                         <h3>JE BikeZ</h3>
 
-                        <p>
-                            A bike-focused web application accompanied
-                            by a separate Playwright Python
-                            automation project.
+                        <p class="project-subtitle">
+                            End-to-End App Development, QA, DevOps &amp; Automation
                         </p>
 
+                        <ul class="project-points">
+                            <li>Developed and deployed the full-stack bike-focused web application end-to-end.</li>
+                            <li>Designed and executed manual &amp; functional QA across all application workflows.</li>
+                            <li>Set up DevOps deployment and automated CI/CD pipelines using GitHub Actions.</li>
+                            <li>Built a dedicated Playwright Python web automation suite for continuous regression
+                                checks.</li>
+                        </ul>
+
                         <div class="chip-list">
+                            <span>App Development</span>
+                            <span>QA Testing</span>
+                            <span>DevOps &amp; CI/CD</span>
                             <span>Playwright Python</span>
-                            <span>Web Testing</span>
-                            <span>CI/CD</span>
                         </div>
 
                         <a href="https://je-bikez-frontend.onrender.com" target="_blank" rel="noreferrer"
@@ -686,9 +933,26 @@
                 challenge? I'd be glad to connect.
             </p>
 
-            <a class="button button-primary email-button" href="mailto:rajutamilarasan1@gmail.com">
-                Contact me ↗
-            </a>
+            <div class="contact-actions">
+                <a class="button button-primary email-button" href="mailto:rajutamilarasan1@gmail.com">
+                    Contact me <span>↗</span>
+                </a>
+                <a class="button button-ghost"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=rajutamilarasan1@gmail.com&su=Portfolio%20Inquiry"
+                    target="_blank" rel="noreferrer">
+                    Open in Gmail <span>↗</span>
+                </a>
+                <button type="button" class="button button-ghost copy-email-btn"
+                    data-email="rajutamilarasan1@gmail.com">
+                    Copy email
+                </button>
+            </div>
+
+            <p class="contact-status" id="contact-status" aria-live="polite"></p>
+
+            <p class="contact-email-note">
+                Direct email: <a href="mailto:rajutamilarasan1@gmail.com">rajutamilarasan1@gmail.com</a>
+            </p>
 
             <div class="social-links">
 
@@ -696,9 +960,8 @@
                     GitHub ↗
                 </a>
 
-                <!-- Replace # with your LinkedIn profile URL -->
-                <a href="#">
-                    LinkedIn
+                <a href="https://www.linkedin.com/in/raju-muthukumar/" target="_blank" rel="noreferrer">
+                    LinkedIn ↗
                 </a>
 
             </div>
@@ -712,9 +975,15 @@
 
     <footer class="site-footer">
 
-        <a class="brand" href="#home">
-            <span class="brand-mark">R<span>.</span></span>
-            <span>RAJU<span class="brand-muted">M</span></span>
+        <a class="brand" href="#home" aria-label="Raju M - Back to top">
+            <span class="brand-orb" aria-hidden="true">
+                <span class="brand-ring"></span>
+                <span class="brand-initials">RM</span>
+            </span>
+            <span class="brand-copy">
+                <span class="brand-name">Raju<span class="brand-accent">.</span>M</span>
+                <span class="brand-role">QA ENGINEER</span>
+            </span>
         </a>
 
         <span>
